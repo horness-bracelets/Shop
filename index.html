@@ -80,8 +80,6 @@ details.wrist[open] summary::after{content:"–"}
 .cl-remove{grid-row:1/3;color:var(--mute);background:none;border:0;font:400 1.1rem 'Cormorant Garamond',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
 .cart-empty{color:var(--mute);font:italic 500 .9rem 'Cormorant Garamond','Iowan Old Style','Palatino Linotype',Georgia,serif;text-align:center;padding:20px 0}
 .cart-total{display:flex;justify-content:space-between;align-items:center;font:600 1.1rem 'Cormorant Garamond','Iowan Old Style','Palatino Linotype',Georgia,serif;padding:10px 0}
-{display:block;width:100%;font:inherit;font-weight:600;color:var(--on);background:var(--acc);border:0;border-radius:12px;padding:14px;margin-top:6px}
-{opacity:.4}
 .field{margin-top:14px}
 .field label{display:block;font:600 .8rem 'Cormorant Garamond',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;margin-bottom:6px}
 .field input,.field textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);resize:vertical}
@@ -188,7 +186,7 @@ details.acc.sm summary{padding:11px 0;font-size:.84rem}
 .wm-add{display:block;width:100%;font:inherit;font-weight:600;color:var(--on);background:var(--acc);border:0;border-radius:12px;padding:14px;margin-top:12px}
 
 mark.ph{background:#fff3b0;color:#5a4a00;padding:0 3px;border-radius:3px}
-# .wrap,# .wrap{max-width:720px;margin:0 auto;padding:20px 18px 10px;line-height:1.65}
+
 .legal h1{font:600 2rem/1.15 'Cormorant Garamond','Iowan Old Style','Palatino Linotype',Georgia,serif;margin:6px 0 10px}
 .legal h2{font:600 1.02rem/1.3 'Cormorant Garamond',system-ui,sans-serif;margin:26px 0 8px}
 .legal p,.legal li{font-size:.92rem;margin:0 0 10px}
@@ -242,13 +240,13 @@ h2.t{font-size:1.9rem}.faq-title{font-size:1.45rem}.modal-head h3{font-size:1.35
 .follow h2.t{color:var(--butter)}.follow p,.follow .handle{color:var(--on)}.follow .social a{color:var(--on);border-color:var(--on)}
 details.acc,details.wrist,.cartline{border-color:var(--line)}
 .stage{box-shadow:0 14px 30px -18px rgba(36,38,79,.6)}
-.tab,.fchip,.chip,.cta,.social a,.stepbtn,.padd,.swatch,.cornerbtn,.wm-add,#addCartBtn,{transition:transform .25s cubic-bezier(.3,1.6,.5,1),background .3s,color .3s,border-color .3s,box-shadow .3s,opacity .3s}
+.tab,.fchip,.chip,.cta,.social a,.stepbtn,.padd,.swatch,.cornerbtn,.wm-add,#addCartBtn{transition:transform .25s cubic-bezier(.3,1.6,.5,1),background .3s,color .3s,border-color .3s,box-shadow .3s,opacity .3s}
 button:active,.cta:active{transform:scale(.93)}
 .swatch:hover .dot{scale:1.18}.dot{transition:scale .25s}
 .pimg img,.pimg .ph{transition:scale .6s}.pcard:hover .pimg img{scale:1.06}
 .swatch,.pcard,.bead-chip{animation:pop .45s cubic-bezier(.3,1.5,.5,1) both}
 @keyframes pop{from{opacity:0;scale:.6}}
-#viewHome,#viewBest,#viewCfg,#,#{animation:fade .6s ease both}
+#viewHome,#viewBest,#viewCfg{animation:fade .6s ease both}
 @keyframes fade{from{opacity:0}}
 main>*,.hero-copy>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
 .hero-copy>:nth-child(2){animation-delay:.1s}.hero-copy>.cta-row{animation-delay:.2s}
@@ -506,7 +504,6 @@ body.cfg{--bg:#f6f2ec;--ink:#141210;--acc:#161412;--on:#f8f5f0;--line:#ded6cb;--
 </div>
 
 
-
 <script>
 const PRICE=6;
 
@@ -573,7 +570,7 @@ const NAMES={
 };
 
 const I18N={
- en:{announce:"Handmade bracelets, made with care.",wristLabel:"Wrist size",chainHeading:"Your Bracelet",
+ en:{announce:"",wristLabel:"Wrist size",chainHeading:"Your Bracelet",
   beads:n=>n===1?"1 bead":n+" beads",emptyNote:"No beads chosen yet — add your first one below.",reset:"Reset",
   addHeading:"Add a Bead",tabRocaille:"Rocailles",tabSeed:"Seed Beads",filterAll:"All",
   rGroups:{A:"Light",B:"Grey & Black",C:"Blue & Turquoise",D:"Yellow & Gold",E:"Orange & Red",F:"Pink",G:"Green"},
@@ -584,7 +581,7 @@ const I18N={
   rocailleWord:"Rocaille",seedWord:"Seed Bead",braceletWord:"Bracelet",wristShort:"wrist",
   cartTitle:"Your Cart",addMore:"+ Configure another bracelet",cartTotalLabel:"Total",
   cartEmpty:"Your cart is empty.",removeAria:"Remove",qtyDec:"decrease quantity",qtyInc:"increase quantity"},
- de:{announce:"Handgemachte Armbänder mit Sorgfalt gefertigt.",wristLabel:"Handgelenkumfang",chainHeading:"Deine Perlenkette",
+ de:{announce:"",wristLabel:"Handgelenkumfang",chainHeading:"Deine Perlenkette",
   beads:n=>n+" Perlen",emptyNote:"Noch keine Perle gewählt – füge unten deine erste hinzu.",reset:"Zurücksetzen",
   addHeading:"Perle hinzufügen",tabRocaille:"Rocailles",tabSeed:"Seedbeads",filterAll:"Alle",
   rGroups:{A:"Hell",B:"Grau & Schwarz",C:"Blau & Türkis",D:"Gelb & Gold",E:"Orange & Rot",F:"Rosa & Pink",G:"Grün"},
@@ -594,7 +591,7 @@ const I18N={
   previewEmpty:"Wähle deine ersten Perlen",priceLabel:"Preis",priceVal:p=>p.toFixed(2).replace(".",",")+" €",addCartBtn:"In den Warenkorb",
   rocailleWord:"Rocaille",seedWord:"Seedbead",braceletWord:"Armband",wristShort:"Handgelenk",
   cartTitle:"Dein Warenkorb",addMore:"+ Weiteres Armband konfigurieren",cartTotalLabel:"Gesamt",
-  cartEmpty:"Dein Warenkorb ist leer.",removeAria:"Entfernen",qtyDec:"Anzahl verringern",qtyInc:"Anzahl erhöhen"}
+  cartEmpty:"Dein Warenkorb ist leer.",removeAria:"Entfernen",qtyDec:"Anzahl verringern",qtyInc:"Anzahl erhöhen"},
 };
 const LANGS=["en","de"];
 function getLang(){
@@ -634,12 +631,11 @@ function applyLang(){
  $("emptyNote").textContent=t().emptyNote;
  $("clear").textContent=t().reset;
  $("addHeading").textContent=t().addHeading;
-  $("priceLabel").textContent=t().priceLabel;
+ $("priceLabel").textContent=t().priceLabel+(lgVatShort(LANG)?" ("+lgVatShort(LANG)+")":"");
  $("pr").textContent=t().priceVal(PRICE);
  $("addCartBtn").textContent=t().addCartBtn;
  $("cartTitle").textContent=t().cartTitle;
  $("cartTotalLabel").textContent=t().cartTotalLabel;
- $("checkoutTitle").textContent=t().checkoutTitle;
  S.filter=t().filterAll;
  document.querySelector('.tab[data-t="rocaille"]').innerHTML=t().tabRocaille+"<br><small>3–4 mm</small>";
  document.querySelector('.tab[data-t="seed"]').innerHTML=t().tabSeed+"<br><small>1–2 mm</small>";
@@ -765,7 +761,6 @@ function openModal(id){$(id).classList.add("open")}
 function closeModal(id){$(id).classList.remove("open")}
 $("cartBtn").onclick=()=>{renderCart();openModal("cartBackdrop")};
 $("cartClose").onclick=()=>closeModal("cartBackdrop");
-
 $("wMinus").onclick=()=>{S.wrist=Math.max(14,+(S.wrist-0.5).toFixed(1));renderInfo()};
 $("wPlus").onclick=()=>{S.wrist=Math.min(22,+(S.wrist+0.5).toFixed(1));renderInfo()};
 $("clear").onclick=()=>{S.beads=[];renderStrand();renderPreview();renderInfo()};
@@ -785,7 +780,7 @@ const H18N={
   heroLead:"Welcome to Hōrness, where every beaded bracelet is handcrafted with passion and care.",
   cta:"Build your custom Hōrness",
   heroSub:"Express your personality with a personalized bracelet. We value quality and authenticity.",
-  facts:[["€6","per bracelet"],["Handmade","with care"],["Your colours","your style"]],
+  facts:[["€6","per bracelet"],["Free shipping","on every order"],["Same day","order by 6 PM"]],
   whyTitle:"Why a personalized bracelet from Hōrness?",
   whyText:"Our bracelets are handcrafted works of art, tailored precisely to your wishes and subjected to multiple quality checks.",
   faqTitle:"Q&A",
@@ -897,7 +892,7 @@ function applyBest(){
  $("wmTitle").textContent=h().wmTitle;
  $("wmHint").textContent=h().wmHint;
  $("wmAdd").textContent=t().addCartBtn;
- $("pgrid").innerHTML=PRODUCTS.map(p=>`<article class="pcard"><div class="pimg">${p.img?`<img src="${p.img}" alt="${p.name[LANG]}">`:`<div class="ph"></div>`}<button class="padd" data-id="${p.id}" aria-label="${h().addAria}">${ICON_ADD}</button></div><div class="pinfo"><div class="pname">${p.name[LANG]}</div><div class="pprice">${t().priceVal(p.price)}</div></div></article>`).join("");
+ $("pgrid").innerHTML=PRODUCTS.map(p=>`<article class="pcard"><div class="pimg">${p.img?`<img src="${p.img}" alt="${p.name[LANG]}">`:`<div class="ph"></div>`}<button class="padd" data-id="${p.id}" aria-label="${h().addAria}">${ICON_ADD}</button></div><div class="pinfo"><div class="pname">${p.name[LANG]}</div><div class="pprice">${t().priceVal(p.price)}${lgVatShort(LANG)?" · "+lgVatShort(LANG):""}</div></div></article>`).join("");
 }
 let toastT=null;
 function showToast(){
@@ -934,8 +929,13 @@ $("wmClose").onclick=()=>closeModal("wristBackdrop");
 $("wmAdd").onclick=()=>{closeModal("wristBackdrop");addProduct(pendingProduct,S.wrist,pendingBtn);};
 
 // ============================================================================
-function footerHtml(){return `<div>${h().foot}</div>`;}
-function applyFooters(){["foot","foot2","foot3"].forEach(id=>{const el=$(id);if(el)el.innerHTML=footerHtml();});}
+// LEGAL TEXTS (DE binding / EN courtesy translation) – Hōrness Bracelets
+// Owner data: fill in every value that starts with "[" – those show highlighted on the page.
+// ============================================================================
+function applyFooters(){
+ // Footer areas intentionally remain visually empty: legal and ordering links were removed.
+ ["foot","foot2","foot3"].forEach(id=>{const el=$(id);if(el)el.innerHTML="";});
+}
 
 function persist(){
  try{localStorage.setItem("hb_state",JSON.stringify({
